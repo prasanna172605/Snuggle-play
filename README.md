@@ -54,3 +54,11 @@ Apply revision2 to the authorized source, compile native controls using `native/
 The provider rail is placed below the fixed header, with exact obsolete promotional sections and generic header categories suppressed while their handlers remain mounted. The dock has compact icon-only navigation, revised drag hit testing, and stronger optical edge treatment; the search overlay uses one scrolling surface and a single search glyph. Native quick controls are redesigned and a focused lower-right React gear detection suppresses the old ball. Player fullscreen layout is landscape-only; exit pauses media, closes to details, and leaves Resume rather than a detail-page Pause button. Existing media sources, access controls, and endpoints are unchanged. No media fetched for tests.
 
 Chromium provider and search/navigation regressions, mocked player UI state regression, Java/DEX compile, APK forced build, and APK signature/metadata all passed. Physical device and Android WebView-specific optical effect/legacy gear suppression remain unverified.
+
+## Snuggle Play 1.0 build 391
+
+Apply revision3, compile the isolated local optical dock with `native/v391/build_glass_dock.sh`, and apply `python revision4.py /path/to/checkout --native-smali-dir /path/to/glassdock-smali/smali`. Force rebuild resources and preserve the same private signing key. Package/name unchanged; build code 391.
+
+The provider rail is separate from the carousel, directly beneath the header. Obsolete categories/promotional rows are masked without removing original handlers. Related categories are discovered from existing controls. Visual switch delays are shorter; upstream response time is unchanged. Touch gestures use the original routing handlers; icons and active labels are white.
+
+Native optical rendering samples only the local browse WebView crop in memory, refracts the edge pixels, and draws white icons; it disables when entering the player or a secure window and falls back when sampling is unusable. No screenshots are written or shared. The optical test verified 6,585 displaced edge pixels versus a zero-displacement control, and unchanged center/outside pixels. Mobile touch, provider regression, native geometry handshake, player opt-out, Android build and signing passed. Device-specific sampling and live catalog behavior remain unverified.

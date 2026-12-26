@@ -62,3 +62,10 @@ Apply revision3, compile the isolated local optical dock with `native/v391/build
 The provider rail is separate from the carousel, directly beneath the header. Obsolete categories/promotional rows are masked without removing original handlers. Related categories are discovered from existing controls. Visual switch delays are shorter; upstream response time is unchanged. Touch gestures use the original routing handlers; icons and active labels are white.
 
 Native optical rendering samples only the local browse WebView crop in memory, refracts the edge pixels, and draws white icons; it disables when entering the player or a secure window and falls back when sampling is unusable. No screenshots are written or shared. The optical test verified 6,585 displaced edge pixels versus a zero-displacement control, and unchanged center/outside pixels. Mobile touch, provider regression, native geometry handshake, player opt-out, Android build and signing passed. Device-specific sampling and live catalog behavior remain unverified.
+
+
+## Snuggle Play 1.0 build 392
+
+After revision4 compile `native/v392/build_glass_dock.sh` and apply `revision5.py` to the authorized checkout. Force rebuild and preserve private signing key. Version code 392, version name 1.0.
+
+Visual corrections: nested and image-only legacy promo strips and generic buttons, marketing banner (not legal notices), Hotstar-related controls grouped when existing actionable catalog controls are found, local loading decoration, scroll-correct native optical sampler with commit synchronization, modest localized curvature, neutral tint and white icons. No endpoints, media access, playback sources or third-party player watermarks changed. Browser fixtures, native Android compile, synthetic displacement/scroll raster test, APK compile and signature verified. Actual device UI and live remote loading overlays not verified.

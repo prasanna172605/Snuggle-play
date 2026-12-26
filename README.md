@@ -30,3 +30,11 @@ Apply the original rebrand overlay to a clean, authorized checkout of the pinned
 - Group Enjoy replaces the old visible beta setup entry but is not marked live: `group-enjoy/` contains the tested, local two-client room-service prototype. Production deployment and authorized Android player integration remain pending.
 
 Validation: offline DOM fixture passed, room-service two-client test passed, Android APK compiled and signature verified with the same certificate as the previous app. Physical-device startup, UI appearance, provider connections and live group playback have not been verified. The signed test artifact is supplied privately to the owner; no public binary release.
+
+## Snuggle Play 1.0 presentation revision
+
+After applying the prior rebranding and UI overlays to the authorized upstream checkout, run `revision1.py`. Use Apktool **force build (`-f`)** after changing version metadata, because incremental resource compilation can retain the old package version. Android version code remains monotonic (388 for 1.0) and the application ID remains com.prasanna.snuggleplay. Preserve the same private signing key for updates.
+
+The revision removes the old provider drawer and relocates existing, actual catalog controls into a horizontal strip, retaining their normal handlers. Five labels are shown; absent integrations are explicitly identified as not connected. No new NetMirror.ltd service, unauthorized media integration or streaming endpoint was added. Other changes: header Settings, four-item navigation, real sliding indicator and swipe, separate Search in glass mode, glass-only compact Home/Search, standard Material/Nothing navigation, cleaned footer with Prasanna links, responsive genre tiles including Kollywood and All OTT search toggle, and short original S-mark launch animation.
+
+The optical lens uses size-aware SVG displacement maps with separate main and Search surfaces. Actual Chromium 159 synthetic pixel test passed: 3360/8120 edge pixels changed and 0/5320 center pixels changed against a scale-zero control. DOM fixture, four-tab screenshot layout, theme and splash completion tests passed. This is browser-rendered evidence, not verification on the user's Android WebView. Existing Group Enjoy prototype remains undeployed.

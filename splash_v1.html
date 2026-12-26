@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Snuggle Play</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:100%;margin:0;background:#08070a;overflow:hidden}
+.stage{position:fixed;inset:0;display:grid;place-items:center;isolation:isolate;animation:exit .26s ease-in 1.4s forwards}
+.ambient{position:absolute;inset:0;background:radial-gradient(ellipse 42% 27% at 50% 49%,rgba(255,32,56,.15) 0%,rgba(120,7,33,.07) 40%,transparent 77%);opacity:0;animation:ambient .85s cubic-bezier(.22,1,.36,1) forwards}
+.mark{width:min(45vw,24vh,220px);height:auto;display:block;object-fit:contain;position:relative;opacity:0;transform:translateY(8px) scale(.88);animation:rise .8s cubic-bezier(.2,.75,.22,1) .08s forwards;filter:drop-shadow(0 10px 24px rgba(230,15,47,.11))}
+@keyframes rise{to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes ambient{to{opacity:1}}
+@keyframes exit{to{opacity:0;transform:scale(1.025)}}
+@media(prefers-reduced-motion:reduce){.mark,.ambient,.stage{animation:none;opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<main class="stage" aria-label="Snuggle Play is starting"><div class="ambient"></div><img class="mark" src="sp_mark.png" alt="Snuggle Play"></main>
+<script>
+(function(){
+ let done=false;
+ function finish(){if(done)return;done=true;try{if(window.NMIntro&&typeof window.NMIntro.onFinish==='function')window.NMIntro.onFinish();}catch(_e){}}
+ // Short, calm transition, with bounded fallback and no copied audio or logo streak effect.
+ const reduced=window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+ setTimeout(finish,reduced?550:1710);
+ document.addEventListener('pointerdown',finish,{once:true});
+})();
+</script>
+</body>
+</html>

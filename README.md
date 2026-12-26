@@ -69,3 +69,12 @@ Native optical rendering samples only the local browse WebView crop in memory, r
 After revision4 compile `native/v392/build_glass_dock.sh` and apply `revision5.py` to the authorized checkout. Force rebuild and preserve private signing key. Version code 392, version name 1.0.
 
 Visual corrections: nested and image-only legacy promo strips and generic buttons, marketing banner (not legal notices), Hotstar-related controls grouped when existing actionable catalog controls are found, local loading decoration, scroll-correct native optical sampler with commit synchronization, modest localized curvature, neutral tint and white icons. No endpoints, media access, playback sources or third-party player watermarks changed. Browser fixtures, native Android compile, synthetic displacement/scroll raster test, APK compile and signature verified. Actual device UI and live remote loading overlays not verified.
+
+
+## Snuggle Play 1.0 build 393 — integrated visual test candidate
+
+Apply revision5, compile `native/v393/build_glass_dock.sh`, then apply `revision6.py` and force rebuild. Application ID, version name and private signing identity retained, version code 393.
+
+One fixed presentation header/rail replaces scroll-dependent position logic; existing provider controls are relocated visually without altering source access or routes. Legacy promotional row and exact marketing banners are masked while legal notices remain. Search fills the viewport with working original tab navigation and one active label. The native optical dock retains valid frames across scroll and heartbeat changes, uses one compositor path and smoothly settles to a stable fallback only after prolonged sampling failure. The local About diagnostic snapshots allowlisted UI geometry, counts and fixed collection flags before opening the dialog; it contains no URLs, content titles, cookies or account data, is copied only by user action, and never sends network requests.
+
+Full assembled app-script regression with network disabled and synthetic catalog markup passed at 360x800, 390x844 and 412x915. Final packaged enhancer matches the locally tested bytes. Native Java six-second frame-state and raster tests, browser scroll/heartbeat and safety guards, Android compile and APK v2/v3 signature passed. The physical Android device, actual live server markup and availability of every requested related catalog remain unverified; no new streaming integrations added.

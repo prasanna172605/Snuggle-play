@@ -46,3 +46,11 @@ Apply revision1, compile the native Quick Controls helper with `native/build_qui
 All three themes now use floating navigation with only the active label; Material You is the fresh-install theme, and only Liquid Glass has optical effects and icon-only compact docking. Existing provider controls are proxied with 26px logos and selected provider and actual related categories first. Original provider page contents and access controls are preserved. The Search back control and switch styling, browsing scroll, splash branding and native Quick Controls have been updated. A remote PHP warning is presented as a catalog error; the upstream server has not been repaired. ZEE5 and SonyLIV remain unconnected where no existing authorized integration is available.
 
 Both Chromium fixtures passed, native Java/DEX compilation and forced Android APK build succeeded, and APK v2/v3 signing, package name, versionName and versionCode were verified. Physical Android device behavior and live catalog data are not verified.
+
+## Snuggle Play 1.0 build 390
+
+Apply revision2 to the authorized source, compile native controls using `native/v390/build_quick_controls.sh`, then run `python revision3.py /path/to/checkout --native-smali-dir /path/to/quickcontrols-smali/smali`. Force build and sign with the original private key. Version code 390, name 1.0, same package and signing certificate.
+
+The provider rail is placed below the fixed header, with exact obsolete promotional sections and generic header categories suppressed while their handlers remain mounted. The dock has compact icon-only navigation, revised drag hit testing, and stronger optical edge treatment; the search overlay uses one scrolling surface and a single search glyph. Native quick controls are redesigned and a focused lower-right React gear detection suppresses the old ball. Player fullscreen layout is landscape-only; exit pauses media, closes to details, and leaves Resume rather than a detail-page Pause button. Existing media sources, access controls, and endpoints are unchanged. No media fetched for tests.
+
+Chromium provider and search/navigation regressions, mocked player UI state regression, Java/DEX compile, APK forced build, and APK signature/metadata all passed. Physical device and Android WebView-specific optical effect/legacy gear suppression remain unverified.
